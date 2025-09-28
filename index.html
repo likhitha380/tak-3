@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advanced Styling & JS Demo</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Carousel ✨ Quiz 💡 & Joke 😂</h1>
+
+    <!-- Carousel Section -->
+    <div class="carousel">
+      <div class="slides">
+        <div class="slide">🏞️ Nature</div>
+        <div class="slide">🏙️ City</div>
+        <div class="slide">🌌 Space</div>
+      </div>
+      <button class="prev">❮</button>
+      <button class="next">❯</button>
+    </div>
+
+    <!-- Quiz Section -->
+    <div class="quiz">
+      <h2 id="qtext">Question will appear here</h2>
+      <div id="choices"></div>
+      <button id="nextBtn">Next</button>
+      <p id="score"></p>
+    </div>
+
+    <!-- Joke Section -->
+    <div class="joke-section">
+      <h2>Random Joke</h2>
+      <p id="jokeText">Click to get a joke!</p>
+      <button id="jokeBtn">Get Joke</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

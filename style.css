@@ -1,0 +1,71 @@
+* Background & container */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(45deg,#ff9a9e,#fad0c4,#a18cd1,#fbc2eb);
+  background-size: 400% 400%;
+  animation: bgAnim 12s ease infinite;
+  display: flex; justify-content: center; align-items: center;
+  min-height: 100vh;
+}
+@keyframes bgAnim {
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+.container {
+  background: rgba(255,255,255,0.9);
+  padding: 20px; border-radius: 8px;
+  width: 90%; max-width: 500px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Responsiveness */
+@media (max-width:600px){ body {font-size:16px;} }
+@media (min-width:601px){ body {font-size:18px;} }
+
+/* Carousel */
+.carousel {
+  position: relative; margin: 20px 0; overflow: hidden;
+  height: 180px;
+}
+.slides {
+  display: flex; transition: transform 0.5s ease;
+}
+.slide {
+  flex: 0 0 100%;
+  display: flex; justify-content: center; align-items: center;
+  font-size: 1.6rem; color: #fff; background: #6a11cb;
+}
+.prev, .next {
+  position: absolute; top:50%; transform:translateY(-50%);
+  background:rgba(0,0,0,0.3); border:none; color:#fff;
+  padding:8px 12px; cursor:pointer;
+}
+.prev { left:10px; } .next { right:10px; }
+
+/* Quiz styles */
+.quiz { margin: 20px 0; }
+.choice-btn {
+  display: block; width:100%; padding:10px;
+  margin: 8px 0; border:2px solid #6a11cb;
+  border-radius:5px; background:#fff; cursor:pointer;
+}
+.choice-btn.correct { background:#28a745; color:#fff;}
+.choice-btn.wrong { background:#dc3545; color:#fff;}
+#nextBtn {
+  margin-top:12px; padding:10px 20px;
+  background:#2575fc; color:#fff;
+  border:none; border-radius:5px; cursor:pointer;
+}
+#score { margin-top:15px; font-weight:bold; }
+
+/* Joke section */
+.joke-section { margin: 20px 0; }
+#jokeText { font-style:italic; margin-bottom:10px; }
+#jokeBtn {
+  padding:8px 16px; background:#ff7700;
+  border:none; color:#fff; border-radius:5px; cursor:pointer;
+}
+#jokeBtn:hover { background:#ff5500; }
